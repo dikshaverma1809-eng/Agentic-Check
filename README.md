@@ -2,7 +2,7 @@
 
 Paste buggy Python code, describe what it should do, and an AI model rewrites it.
 
-**Live demo:** ADD_YOUR_LINK_HERE
+**Live demo:** https://agentic-check-39kq3tpzd2y7ahceueyvli.streamlit.app/
 
 Built with Streamlit and the Groq API (`openai/gpt-oss-20b`).
 
